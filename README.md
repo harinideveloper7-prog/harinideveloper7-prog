@@ -1,10 +1,10 @@
-# Your Name
+# Harini
 
 ### Full-Stack Developer & UX/UI Designer
 
 Bridging scalable design systems and production web applications.
 
-[Portfolio](https://your-portfolio-link.com) | [LinkedIn](https://linkedin.com/in/your-handle) | [Behance](https://behance.net/your-handle) | [GitHub](https://github.com/your-username)
+[GitHub](https://github.com/harinideveloper7-prog) | [Behance](https://www.behance.net/harini_ramaiah) | [LinkedIn](https://linkedin.com/in/your-handle) | [Email](mailto:harinideveloper7@gmail.com)
 
 ---
 
@@ -76,4 +76,4 @@ Bridging scalable design systems and production web applications.
 
 ---
 
-Feel free to explore my repositories for code and projects! If you'd like to connect or collaborate, reach out via [LinkedIn](https://linkedin.com/in/your-handle) or email at [your.email@example.com](mailto:your.email@example.com).# Harini.Developer
+Feel free to explore my repositories for code and projects! If you'd like to connect or collaborate, reach out via [Behance](https://www.behance.net/harini_ramaiah) or email at [harinideveloper7@gmail.com](mailto:harinideveloper7@gmail.com).
